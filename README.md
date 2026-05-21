@@ -4,6 +4,8 @@
 ##  Proje Özeti
 Bu proje, hastaların biyometrik (vücut sıcaklığı) ve çevresel (ortam ısısı, nem, basınç) verilerini eşzamanlı olarak takip etmek amacıyla tasarlanmış, **Nesnelerin İnterneti (IoT)** tabanlı akıllı bir telemetri istasyonudur. Sistem, donanım katmanında toplanan verileri bulut sunucularına aktarır ve MATLAB destekli otonom karar algoritmaları ile kritik durumlarda anlık acil durum bildirimleri (e-posta) üretir.
 
+Canlı Veri Takibi : https://thingspeak.mathworks.com/channels/3373245
+
 ##  Donanım Mimarisi
 Sistem, giyilebilir teknoloji standartlarına uygun olarak düşük güç tüketimi ve kompakt tasarım hedeflenerek inşa edilmiştir.
 * **Mikrodenetleyici:** Seeed Studio XIAO ESP32-C3 (RISC-V 32-bit, Wi-Fi 2.4GHz)
